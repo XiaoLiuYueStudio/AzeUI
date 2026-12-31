@@ -1,0 +1,4 @@
+## Interface: 38002
+## Title: AzeUI 示例
+## Dependencies: AzeUI
+Example.lua
